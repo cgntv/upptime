@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-29": 369,
+      "2026-11-30": 411,
+      "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
@@ -379,8 +380,7 @@
       "2025-12-04": 1440,
       "2025-12-03": 1440,
       "2025-12-02": 1440,
-      "2025-12-01": 1440,
-      "2025-11-30": 1440
+      "2025-12-01": 1440
     }
   },
   {
@@ -389,16 +389,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/sewajasjogja.com.ico",
     "slug": "sewa-jas-jogja",
     "status": "up",
-    "uptime": "78.49%",
+    "uptime": "78.50%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 3315,
-    "timeDay": 1903,
-    "timeWeek": 3633,
-    "timeMonth": 3718,
-    "timeYear": 3311,
+    "timeDay": 3998,
+    "timeWeek": 3836,
+    "timeMonth": 3761,
+    "timeYear": 3310,
     "dailyMinutesDown": {
       "2025-12-05": 33,
       "2025-12-10": 33,
@@ -418,11 +418,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.08%",
-    "time": 1302,
-    "timeDay": 622,
-    "timeWeek": 636,
-    "timeMonth": 804,
-    "timeYear": 1347,
+    "time": 1301,
+    "timeDay": 629,
+    "timeWeek": 619,
+    "timeMonth": 702,
+    "timeYear": 1345,
     "dailyMinutesDown": {
       "2025-12-11": 219,
       "2025-12-10": 1440,
