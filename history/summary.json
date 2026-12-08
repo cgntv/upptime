@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 313,
+      "2026-12-08": 611,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -394,11 +394,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 3314,
-    "timeDay": 0,
-    "timeWeek": 3499,
-    "timeMonth": 3573,
-    "timeYear": 3306,
+    "time": 3316,
+    "timeDay": 4074,
+    "timeWeek": 3571,
+    "timeMonth": 3590,
+    "timeYear": 3308,
     "dailyMinutesDown": {
       "2025-12-10": 33,
       "2025-12-17": 20,
@@ -412,10 +412,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/lavatourmerapi-adv.online.ico",
     "slug": "lava-tour-merapi-adventure",
     "status": "down",
-    "uptime": "89.69%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptime": "89.68%",
+    "uptimeDay": "79.31%",
+    "uptimeWeek": "97.04%",
+    "uptimeMonth": "99.32%",
     "uptimeYear": "99.19%",
     "time": 1279,
     "timeDay": 0,
@@ -428,7 +428,7 @@
       "2025-12-09": 1440,
       "2025-12-23": 29,
       "2026-01-03": 17,
-      "2026-12-08": 0
+      "2026-12-08": 298
     }
   }
 ]
